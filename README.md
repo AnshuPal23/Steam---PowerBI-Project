@@ -76,9 +76,3 @@ An interactive Power BI dashboard analyzing over **27,000 Steam games**, built t
 
 ---
 
-## 👩‍💻 Created By
-
-**Daria Riabtceva**  
-🎓 Power BI Portfolio Project
-🔗 [LinkedIn](https://www.linkedin.com/in/daria-riabtceva/)
-💻 [GitHub](https://github.com/daria7410)
